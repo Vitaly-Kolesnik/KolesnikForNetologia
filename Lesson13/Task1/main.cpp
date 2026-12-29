@@ -17,7 +17,6 @@ void TestExampleFromTask() {
 }
 
 void TestAnyCallOrder() {
-    // Методы можно вызывать в любом порядке - запрос строится корректно.
     SqlSelectQueryBuilder query_builder;
     query_builder.AddWhere("id", "42");
     query_builder.AddFrom("students");
