@@ -26,8 +26,6 @@ void TestAddColumnsVector() {
 }
 
 void TestAddWhereMap() {
-    // std::map упорядочен по ключу, поэтому порядок условий детерминирован:
-    // id идет перед name.
     SqlSelectQueryBuilder query_builder;
     query_builder.AddColumns({"name", "phone"});
     query_builder.AddFrom("students");
@@ -37,7 +35,6 @@ void TestAddWhereMap() {
 }
 
 void TestMixedWhereCalls() {
-    // Одиночные AddWhere и AddWhere(map) можно комбинировать.
     SqlSelectQueryBuilder query_builder;
     query_builder.AddColumn("name");
     query_builder.AddFrom("students");
