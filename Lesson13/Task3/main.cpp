@@ -49,7 +49,6 @@ void TestGreaterOrEqualAndLessOrEqual() {
 }
 
 void TestBaseClassStillWorks() {
-    // Базовый класс не сломан наследником.
     SqlSelectQueryBuilder query_builder;
     query_builder.AddColumns({"name", "phone"});
     query_builder.AddFrom("students");
@@ -58,7 +57,7 @@ void TestBaseClassStillWorks() {
     assert(query_builder.BuildQuery() == "SELECT name, phone FROM students WHERE id=42 AND name=John;");
 }
 
-} // namespace
+}
 
 int main() {
     TestExampleFromTask();
