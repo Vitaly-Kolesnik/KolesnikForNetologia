@@ -27,7 +27,6 @@ void TestLessThan() {
 }
 
 void TestMixedConditions() {
-    // Обычные условия (=) из базового класса комбинируются с > и <.
     AdvancedSqlSelectQueryBuilder query_builder;
     query_builder.AddColumn("name");
     query_builder.AddFrom("students");
